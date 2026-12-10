@@ -1,0 +1,11 @@
+# Kodi add-on rules require UNIX end-of-line for all text files.
+#
+# core.autocrlf=true on a Windows box rewrites the working tree to CRLF on
+# checkout, and build_zip.ps1 zips the working tree exactly as it is - so the
+# shipped archive would carry CRLF even though the committed blobs are LF.
+# Pinning eol=lf here makes the archive reproducible on any machine.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary

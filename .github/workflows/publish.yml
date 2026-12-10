@@ -1,0 +1,45 @@
+name: publish
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout add-on
+        uses: actions/checkout@v4
+        with:
+          path: addon
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          repository: Day-Anger/repository.dayanger
+          ssh-key: ${{ secrets.REPOSITORY_DEPLOY_KEY }}
+          path: repo
+
+      - name: Build and push
+        working-directory: repo
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin master
+            git reset --hard origin/master
+            python3 tools/build_repo.py --addon "$GITHUB_WORKSPACE/addon"
+            git add -A
+            if git diff --cached --quiet; then
+              echo "repository is up to date"
+              exit 0
+            fi
+            git commit --amend --no-edit
+            if git push --force-with-lease origin HEAD:master; then
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          exit 1

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+  <!-- General -->
+  <category label="32000">
+    <setting label="32022" type="lsep" />
+    <setting label="32021" id="elementum.torrentapi.use_server" type="bool" default="true" />
+    <setting label="32010" id="elementum.torrentapi.protocol" type="select" lvalues="32011|32012|32013" default="0" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32001" type="text" id="elementum.torrentapi.host" default="https://jac.red" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32002" type="text" id="elementum.torrentapi.api_key" default="1" subsetting="true" visible="eq(-3,true)" />
+
+    <setting label="32014" type="lsep" />
+    <setting label="32021" id="elementum.torrentapi.use_server_2" type="bool" default="true" />
+    <setting label="32010" id="elementum.torrentapi.protocol_2" type="select" lvalues="32011|32012|32013" default="0" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32001" type="text" id="elementum.torrentapi.host_2" default="https://jr.maxvol.pro" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32002" type="text" id="elementum.torrentapi.api_key_2" default="" subsetting="true" visible="eq(-3,true)" />
+
+    <setting label="32016" type="lsep" />
+    <setting label="32021" id="elementum.torrentapi.use_server_3" type="bool" default="false" />
+    <setting label="32010" id="elementum.torrentapi.protocol_3" type="select" lvalues="32011|32012|32013" default="0" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32001" type="text" id="elementum.torrentapi.host_3" default="" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32002" type="text" id="elementum.torrentapi.api_key_3" default="" subsetting="true" visible="eq(-3,true)" />
+
+    <setting type="sep"/>
+    <setting label="32003" type="text" id="elementum.torrentapi.settings_validated" default="" enable="false" />
+    <setting label="32004" type="action" action="RunScript(script.elementum.torrentapi, validate_settings)" option="close" />
+    <setting label="32008" id="elementum.torrentapi.max_results" type="slider" default="20" option="int" range="5,5,200" />
+    <setting label="32007" id="elementum.torrentapi.kodi_language" type="bool" default="false" />
+  </category>
+
+  <!-- Filtering -->
+  <category label="32050">
+    <setting label="32051" type="lsep" />
+    <setting label="32052" id="elementum.torrentapi.sort_by" type="enum" lvalues="32053|32054|32055|32056" default="3" />
+    <setting label="32057" id="elementum.torrentapi.filter_exclude_no_seed" type="bool" default="true" />
+    <setting label="32059" id="elementum.torrentapi.use_smart_show_filter" type="bool" default="true" />
+
+    <setting label="32100" type="lsep"/>
+    <setting label="32101" id="elementum.torrentapi.filter_keywords_enabled" type="bool" default="false" />
+    <setting label="32102" id="elementum.torrentapi.keywords_block" type="text" default="" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32103" id="elementum.torrentapi.keywords_require" type="text" default="" subsetting="true" visible="eq(-2,true)" />
+
+    <setting label="32150" type="lsep"/>
+    <setting label="32151" id="elementum.torrentapi.filter_size_enabled" type="bool" default="false" />
+    <setting label="32152" id="elementum.torrentapi.size_include_unknown" type="bool" default="true" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32153" id="elementum.torrentapi.size_min" type="slider" option="float" range="0,0.25,100" default="0" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32154" id="elementum.torrentapi.size_max" type="slider" option="float" range="1,1,200" default="100" subsetting="true" visible="eq(-3,true)" />
+    <setting label="32155" id="elementum.torrentapi.size_movie_min" type="slider" option="float" range="0,0.25,100" default="0.5" subsetting="true" visible="eq(-4,true)" />
+    <setting label="32156" id="elementum.torrentapi.size_movie_max" type="slider" option="float" range="1,1,200" default="30" subsetting="true" visible="eq(-5,true)" />
+    <setting label="32157" id="elementum.torrentapi.size_season_min" type="slider" option="float" range="0,0.5,100" default="0.5" subsetting="true" visible="eq(-6,true)" />
+    <setting label="32158" id="elementum.torrentapi.size_season_max" type="slider" option="float" range="1,1,200" default="10" subsetting="true" visible="eq(-7,true)" />
+    <setting label="32159" id="elementum.torrentapi.size_episode_min" type="slider" option="float" range="0,0.1,100" default="0" subsetting="true" visible="eq(-8,true)" />
+    <setting label="32160" id="elementum.torrentapi.size_episode_max" type="slider" option="float" range="1,0.1,200" default="1" subsetting="true" visible="eq(-9,true)" />
+
+    <setting label="32200" type="lsep"/>
+    <setting label="32201" id="elementum.torrentapi.filter_include_resolution_enabled" type="bool" default="true" />
+    <setting label="32202" id="elementum.torrentapi.include_resolution_4k" type="bool" default="true" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32203" id="elementum.torrentapi.include_resolution_2k" type="bool" default="true" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32204" id="elementum.torrentapi.include_resolution_1080p" type="bool" default="true" subsetting="true" visible="eq(-3,true)" />
+    <setting label="32205" id="elementum.torrentapi.include_resolution_720p" type="bool" default="true" subsetting="true" visible="eq(-4,true)" />
+    <setting label="32206" id="elementum.torrentapi.include_resolution_480p" type="bool" default="true" subsetting="true" visible="eq(-5,true)" />
+    <setting label="32207" id="elementum.torrentapi.include_resolution_240p" type="bool" default="false" subsetting="true" visible="eq(-6,true)" />
+    <setting label="32208" id="elementum.torrentapi.include_resolution_unknown" type="bool" default="true" subsetting="true" visible="eq(-7,true)" />
+
+    <setting label="32250" type="lsep"/>
+    <setting label="32251" id="elementum.torrentapi.filter_include_release" type="bool" default="true" />
+    <setting label="32252" id="elementum.torrentapi.include_release_brrip" type="bool" default="true" subsetting="true" visible="eq(-1,true)" />
+    <setting label="32253" id="elementum.torrentapi.include_release_webdl" type="bool" default="true" subsetting="true" visible="eq(-2,true)" />
+    <setting label="32254" id="elementum.torrentapi.include_release_hdrip" type="bool" default="true" subsetting="true" visible="eq(-3,true)" />
+    <setting label="32255" id="elementum.torrentapi.include_release_hdtv" type="bool" default="true" subsetting="true" visible="eq(-4,true)" />
+    <setting label="32256" id="elementum.torrentapi.include_release_dvd" type="bool" default="true" subsetting="true" visible="eq(-5,true)" />
+    <setting label="32257" id="elementum.torrentapi.include_release_h26x" type="bool" default="true" subsetting="true" visible="eq(-6,true)" />
+    <setting label="32258" id="elementum.torrentapi.include_release_dvdscr" type="bool" default="true" subsetting="true" visible="eq(-7,true)" />
+    <setting label="32259" id="elementum.torrentapi.include_release_screener" type="bool" default="true" subsetting="true" visible="eq(-8,true)" />
+    <setting label="32260" id="elementum.torrentapi.include_release_3d" type="bool" default="false" subsetting="true" visible="eq(-9,true)" />
+    <setting label="32261" id="elementum.torrentapi.include_release_telesync" type="bool" default="false" subsetting="true" visible="eq(-10,true)" />
+    <setting label="32262" id="elementum.torrentapi.include_release_cam" type="bool" default="false" subsetting="true" visible="eq(-11,true)" />
+    <setting label="32263" id="elementum.torrentapi.include_release_tvrip" type="bool" default="true" subsetting="true" visible="eq(-12,true)" />
+    <setting label="32264" id="elementum.torrentapi.include_release_iptvrip" type="bool" default="true" subsetting="true" visible="eq(-13,true)" />
+    <setting label="32265" id="elementum.torrentapi.include_release_vhsrip" type="bool" default="false" subsetting="true" visible="eq(-14,true)" />
+    <setting label="32266" id="elementum.torrentapi.include_release_trailer" type="bool" default="false" subsetting="true" visible="eq(-15,true)" />
+    <setting label="32267" id="elementum.torrentapi.include_release_workprint" type="bool" default="false" subsetting="true" visible="eq(-16,true)" />
+    <setting label="32268" id="elementum.torrentapi.include_release_line" type="bool" default="false" subsetting="true" visible="eq(-17,true)" />
+    <setting label="32269" id="elementum.torrentapi.include_release_unknown" type="bool" default="true" subsetting="true" visible="eq(-18,true)" />
+  </category>
+
+  <!-- Logging -->
+  <category label="32300">
+    <setting label="32301" id="elementum.torrentapi.debug_logging" type="bool" default="false" />
+  </category>
+</settings>

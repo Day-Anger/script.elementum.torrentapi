@@ -1,0 +1,47 @@
+v1.0.0
+First public release of Elementum Torrent API, a standalone search provider for Elementum.
+
+Search APIs:
+    - Three APIs, chosen per server slot: Jackett JSON (/api/v2.0/indexers/.../results),
+      Torznab XML (Jackett, Prowlarr, Newznab; RSS + torznab:attr) and JacRed Native JSON
+      (/api/v1.0/torrents).
+    - Up to three servers per search. Requests run in a thread pool with a shared 15 s
+      budget; each server gets the remaining budget capped by the request timeout. Results
+      are merged and deduplicated by info_hash. A single server is queried directly on the
+      calling thread, without importing concurrent.futures.
+    - Per-slot enable switch, protocol, host and API key. A disabled slot or a slot with
+      an empty host is skipped. Shipped defaults: https://jac.red with key "1" and
+      https://jr.maxvol.pro without a key (both JSON, both enabled); slot 3 is empty and
+      disabled.
+    - Torznab caps are requested once and cached for 24 h in the addon profile directory
+      (keyed by host + API key; a corrupt cache is a miss). Only parameters advertised by
+      the server are sent; without caps only t=search&q= is used.
+    - Validate settings checks the first enabled slot through its own protocol: JSON
+      indexers endpoint, Torznab t=caps, Native /api/v1.0/conf.
+
+Settings and filtering:
+    - Settings use enable switches; dependent fields are hidden by visible="eq(-N,true)"
+      with subsetting="true", the same pattern script.elementum.burst uses, and the switch
+      is also enforced in code.
+    - Filters: keywords (Block/Require), size (overall and per type: movie, season,
+      episode), resolution, release type, hide torrents without seeds, smart show filter;
+      sorting by resolution, seeds, size or balanced.
+    - Interface strings and addon.xml metadata in English and Russian.
+    - Debug logging masks the API key.
+
+Behaviour carried from script.elementum.jackett by the source:
+    - Sorting by size compares bytes, not the display string ("1.42 GB" against
+      "900.5 MB").
+    - "Include unknown file size" works: the source compared the function object with -1,
+      so unknown sizes were always dropped.
+    - The keyword filters are not inverted: "Block" removes matches and "Require" keeps
+      them. Matching is case-insensitive, and an empty entry does not filter everything.
+    - The size filter uses the per-type limits (movie/season/episode). In the source the
+      settings id was `size_movies_min` while the code read `size_movie_min`.
+    - A transport failure reports the reason the server actually returned, not a generic
+      "Connection error".
+    - An API key of any length. The source requires exactly 32 characters, so a shared key
+      such as "1" never passes and the client is never created.
+
+Only the standard library and Kodi-native modules are imported. Nothing is bundled in
+resources/libs, so the add-on runs on Windows, Linux and Android without extra packages.

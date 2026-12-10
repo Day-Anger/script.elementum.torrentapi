@@ -1,0 +1,346 @@
+# Kodi Media Center language file
+# Add-on Name: Elementum Torrent API
+# Add-on id: script.elementum.torrentapi
+# Add-on provider: Day Anger
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Elementum Torrent API\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 00:00+0300\n"
+"PO-Revision-Date: 2026-12-10 00:00+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Host"
+msgstr ""
+
+msgctxt "#32002"
+msgid "API Key"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Settings valid"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Validate settings"
+msgstr ""
+
+msgctxt "#32006"
+msgid "Successfully connected"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Use Kodi language for title search"
+msgstr ""
+
+msgctxt "#32008"
+msgid "Limit torrent count"
+msgstr ""
+
+msgctxt "#32009"
+msgid "Connection failed. Check log for more info"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Search API"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Jackett JSON"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Torznab XML"
+msgstr ""
+
+msgctxt "#32013"
+msgid "JacRed Native"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Server 2"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Server 3"
+msgstr ""
+
+msgctxt "#32021"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32022"
+msgid "Server 1"
+msgstr ""
+
+msgctxt "#32050"
+msgid "Filtering"
+msgstr ""
+
+msgctxt "#32051"
+msgid "General"
+msgstr ""
+
+msgctxt "#32052"
+msgid "Sort returned results by"
+msgstr ""
+
+msgctxt "#32053"
+msgid "Resolution"
+msgstr ""
+
+msgctxt "#32054"
+msgid "Seeds"
+msgstr ""
+
+msgctxt "#32055"
+msgid "Size"
+msgstr ""
+
+msgctxt "#32056"
+msgid "Balanced"
+msgstr ""
+
+msgctxt "#32057"
+msgid "Hide torrents without seeds"
+msgstr ""
+
+msgctxt "#32059"
+msgid "Use smart filter for shows"
+msgstr ""
+
+msgctxt "#32100"
+msgid "Filter Keywords"
+msgstr ""
+
+msgctxt "#32101"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32102"
+msgid "Block"
+msgstr ""
+
+msgctxt "#32103"
+msgid "Require"
+msgstr ""
+
+msgctxt "#32150"
+msgid "Filter Size"
+msgstr ""
+
+msgctxt "#32151"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32152"
+msgid "Include unknown file size"
+msgstr ""
+
+msgctxt "#32153"
+msgid "Min Size (GB)"
+msgstr ""
+
+msgctxt "#32154"
+msgid "Max Size (GB)"
+msgstr ""
+
+msgctxt "#32155"
+msgid "Min Movie Size (GB)"
+msgstr ""
+
+msgctxt "#32156"
+msgid "Max Movie Size (GB)"
+msgstr ""
+
+msgctxt "#32157"
+msgid "Min Season Size (GB)"
+msgstr ""
+
+msgctxt "#32158"
+msgid "Max Season Size (GB)"
+msgstr ""
+
+msgctxt "#32159"
+msgid "Min Episode Size (GB)"
+msgstr ""
+
+msgctxt "#32160"
+msgid "Max Episode Size (GB)"
+msgstr ""
+
+msgctxt "#32200"
+msgid "Filter Resolution"
+msgstr ""
+
+msgctxt "#32201"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32202"
+msgid "4K/2160p"
+msgstr ""
+
+msgctxt "#32203"
+msgid "2K/1440p"
+msgstr ""
+
+msgctxt "#32204"
+msgid "1080p"
+msgstr ""
+
+msgctxt "#32205"
+msgid "720p"
+msgstr ""
+
+msgctxt "#32206"
+msgid "480p"
+msgstr ""
+
+msgctxt "#32207"
+msgid "240p"
+msgstr ""
+
+msgctxt "#32208"
+msgid "Unknown"
+msgstr ""
+
+msgctxt "#32250"
+msgid "Filter Release Type"
+msgstr ""
+
+msgctxt "#32251"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32252"
+msgid "BRRip/BDRip/Bluray"
+msgstr ""
+
+msgctxt "#32253"
+msgid "WebDL/WebRip"
+msgstr ""
+
+msgctxt "#32254"
+msgid "HDRip"
+msgstr ""
+
+msgctxt "#32255"
+msgid "HDTV"
+msgstr ""
+
+msgctxt "#32256"
+msgid "DVDRip"
+msgstr ""
+
+msgctxt "#32257"
+msgid "h26x"
+msgstr ""
+
+msgctxt "#32258"
+msgid "DVDScr"
+msgstr ""
+
+msgctxt "#32259"
+msgid "Screener/SCR"
+msgstr ""
+
+msgctxt "#32260"
+msgid "3D"
+msgstr ""
+
+msgctxt "#32261"
+msgid "TeleSync/TS/TC"
+msgstr ""
+
+msgctxt "#32262"
+msgid "Cam/HDCam"
+msgstr ""
+
+msgctxt "#32263"
+msgid "TVRip/SATRip"
+msgstr ""
+
+msgctxt "#32264"
+msgid "IPTVRip"
+msgstr ""
+
+msgctxt "#32265"
+msgid "VHSRip"
+msgstr ""
+
+msgctxt "#32266"
+msgid "Trailer"
+msgstr ""
+
+msgctxt "#32267"
+msgid "Workprint"
+msgstr ""
+
+msgctxt "#32268"
+msgid "Line"
+msgstr ""
+
+msgctxt "#32269"
+msgid "Unknown"
+msgstr ""
+
+msgctxt "#32300"
+msgid "Logging"
+msgstr ""
+
+msgctxt "#32301"
+msgid "Debug log"
+msgstr ""
+
+msgctxt "#32600"
+msgid "Host is invalid"
+msgstr ""
+
+msgctxt "#32601"
+msgid "API key is empty"
+msgstr ""
+
+msgctxt "#32602"
+msgid "Searching..."
+msgstr ""
+
+msgctxt "#32603"
+msgid "Unable to connect, are your settings correct?"
+msgstr ""
+
+msgctxt "#32604"
+msgid "Requesting results from the server..."
+msgstr ""
+
+msgctxt "#32700"
+msgid "Jackett request failed: {}"
+msgstr ""
+
+msgctxt "#32703"
+msgid "Critical error, check log for more info"
+msgstr ""
+
+msgctxt "#32750"
+msgid "Filtering result..."
+msgstr ""
+
+msgctxt "#32753"
+msgid "Sorting..."
+msgstr ""
+
+msgctxt "#32800"
+msgid "This addon is a provider for Elementum. Nothing to do for me..."
+msgstr ""

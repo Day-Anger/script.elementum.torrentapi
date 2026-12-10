@@ -1,0 +1,41 @@
+# Release artifacts
+Target/
+
+# Working source artwork, not shipped and not needed to build the addon
+/assets/
+
+# Local planning notes and agent instructions (not published)
+/.kiro/
+/AGENTS.md
+
+# Local test config (holds the API key)
+.env
+.env.*
+!.env.example
+
+# Build counter (survives cleaning Target/, so a suffix is never reused)
+.build_number
+
+# IDE / caches
+.idea/
+.vscode/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Coverage and scanner output (read by Sonar, not shipped)
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.scannerwork/
+.sonar/
+kodi-addon-checker.log
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

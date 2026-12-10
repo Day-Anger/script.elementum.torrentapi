@@ -1,0 +1,5 @@
+[run]
+source = src
+# Relative paths, so the coverage report can be read from the project root by the
+# Sonar scanner. With absolute paths the report is ignored and coverage reads 0.
+relative_files = true

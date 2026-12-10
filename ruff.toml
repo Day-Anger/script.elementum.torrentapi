@@ -1,0 +1,14 @@
+# ruff.toml — конфигурация линтера проекта.
+
+# target-version обязан быть py38: пол кода аддона — Python 3.8 (Kodi 21 на Windows
+# поставляется с 3.8.x), а дефолтный target ruff — 3.10, на котором он предлагает
+# PEP 604 (`int | None`). На py38 вместо этого предлагается
+# `from __future__ import annotations`, что безопасно.
+target-version = "py38"
+line-length = 88
+exclude = ["Target", ".ruff_cache"]
+
+[lint]
+# Правила не отключаются: находки исправляются, а не подавляются.
+# E501 в дефолтном наборе ruff нет, поэтому он добавлен явно — код ему соответствует.
+extend-select = ["E501"]

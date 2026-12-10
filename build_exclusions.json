@@ -1,0 +1,31 @@
+{
+  "dirs": [
+    ".git",
+    ".github",
+    ".idea",
+    ".vscode",
+    ".ruff_cache",
+    ".kiro",
+    "__pycache__",
+    "Target",
+    "tests",
+    "bench",
+    "assets"
+  ],
+  "files": [
+    ".gitignore",
+    ".gitattributes",
+    ".env",
+    ".env.example",
+    ".build_number",
+    "AGENTS.md",
+    "ruff.toml",
+    "build_exclusions.json",
+    "build_zip.py",
+    "build_zip.bat",
+    "sonar-project.properties",
+    ".coveragerc",
+    ".coverage",
+    "coverage.xml"
+  ]
+}
